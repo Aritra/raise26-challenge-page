@@ -194,6 +194,14 @@ details summary::after { content: "+"; color: var(--muted); font-weight: 400; }
 details[open] summary::after { content: "\2013"; }
 details p { margin-top: 8px; color: var(--muted); }
 
+/* workshop materials */
+.mats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.mat { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 18px; display: grid; gap: 10px; align-content: start; grid-template-rows: auto auto 1fr auto; }
+.mat .kind { font: 600 12px/1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); }
+.mat .btns { margin-top: 6px; }
+.mat.soon { border-style: dashed; }
+.mat.soon .kind { color: var(--saffron); }
+.badge { display: inline-block; font: 600 12px/1 var(--font-body); padding: 6px 10px; border-radius: 99px; background: var(--chip); color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size: 14px; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; }
 </style>
@@ -205,6 +213,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
     <a class="brand" href="#top">RAISE'26 <span class="tri" aria-label="Tricolour"><span class="t">Tri</span><span class="c">col</span><span class="o">our</span></span> Wall</a>
     <div class="links">
       <a href="#start">Get started</a>
+      <a href="#materials">Materials</a>
       <a href="#task">Task</a>
       <a href="#inputs">Inputs</a>
       <a href="#scoring">Scoring</a>
@@ -276,6 +285,36 @@ python -m raise26_challenge.suite kit/pretrained/submission \
 python -m raise26_challenge.validate my_submission/</pre>
         <p class="small muted">The kit README has the full tour: <a href="https://github.com/Aritra/raise26-challenge/blob/main/kit/README.md">kit/README.md</a>.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="materials">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Workshop materials</div>
+      <h2>Slides, primer and submissions</h2>
+      <p class="muted">Everything from the 19 December workshop in one place.</p>
+    </div>
+    <div class="mats">
+      <article class="mat">
+        <div class="kind">Slides</div>
+        <h3>Workshop presentation</h3>
+        <p class="small muted">The deck from the hands-on session: the task, the kit pipeline, scoring and how to train and submit. Opens in Google Slides, no sign-in needed.</p>
+        <div class="btns"><a class="btn primary" href="https://docs.google.com/presentation/d/1ylrw1-26CRtPpBfwMmASxIbnFDd1jtTpnqKl-vgwGhc/edit?usp=sharing" target="_blank" rel="noopener">View the slides</a></div>
+      </article>
+      <article class="mat">
+        <div class="kind">Reading · PDF, 25 pages</div>
+        <h3>Robot learning primer</h3>
+        <p class="small muted">Background for the challenge: reinforcement learning from the basics, robot arms and classical control, training versus inference, and the path from RL to vision-language-action models.</p>
+        <div class="btns"><a class="btn primary" href="media/robot_learning_primer.pdf" target="_blank" rel="noopener">Read the primer</a><a class="btn" href="media/robot_learning_primer.pdf" download>Download (5.6 MB)</a></div>
+      </article>
+      <article class="mat soon">
+        <div class="kind">Submissions</div>
+        <h3>Submission portal</h3>
+        <p class="small muted">Upload your <code>policy.onnx</code> and <code>policy.yaml</code> and see your scores on the leaderboard. The link will appear here when the portal opens. Until then, check your folder with <code>python -m raise26_challenge.validate</code>.</p>
+        <div class="btns"><span class="badge">Coming soon</span></div>
+      </article>
     </div>
   </div>
 </section>
