@@ -267,7 +267,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
         <li><div><h3>Explore a scene</h3><p>Make practice scenes from any seed, look at the five camera feeds, the calibration, the robot readings and the reach map.</p></div></li>
         <li><div><h3>Run the baseline</h3><p>Watch the pretrained baseline build the wall, then score it on practice scenes with the same scorer the organisers use.</p></div></li>
         <li><div><h3>Build your own</h3><p>Retrain the skill with PPO, replace any module with your own network, or train one end-to-end policy from the cameras.</p></div></li>
-        <li><div><h3>Export and check</h3><p>Export to ONNX, run the validator, and package <code>policy.onnx</code> with <code>policy.yaml</code>. The submission portal opens after the workshop.</p></div></li>
+        <li><div><h3>Export and check</h3><p>Export to ONNX, run the validator, and package <code>policy.onnx</code> with <code>policy.yaml</code>. Upload it on the <a href="https://csis.bits-hyderabad.ac.in/raise26robothon/" target="_blank" rel="noopener">submission portal</a>.</p></div></li>
       </ol>
       <div style="display:grid; gap:14px; align-content:start; min-width:0">
         <h3>Prefer your own machine?</h3>
@@ -309,11 +309,11 @@ python -m raise26_challenge.validate my_submission/</pre>
         <p class="small muted">Background for the challenge: reinforcement learning from the basics, robot arms and classical control, training versus inference, and the path from RL to vision-language-action models.</p>
         <div class="btns"><a class="btn primary" href="media/robot_learning_primer.pdf" target="_blank" rel="noopener">Read the primer</a><a class="btn" href="media/robot_learning_primer.pdf" download>Download (5.6 MB)</a></div>
       </article>
-      <article class="mat soon">
+      <article class="mat">
         <div class="kind">Submissions</div>
         <h3>Submission portal</h3>
-        <p class="small muted">Upload your <code>policy.onnx</code> and <code>policy.yaml</code> and see your scores on the leaderboard. The link will appear here when the portal opens. Until then, check your folder with <code>python -m raise26_challenge.validate</code>.</p>
-        <div class="btns"><span class="badge">Coming soon</span></div>
+        <p class="small muted">Register your team, and once the organisers approve it, upload <code>policy.onnx</code> and <code>policy.yaml</code>. Each upload is scored on the hidden scenes and ranked on the leaderboard. Limits: 1 submission per day, 20 in total. Check your folder first with <code>python -m raise26_challenge.validate</code>.</p>
+        <div class="btns"><a class="btn primary" href="https://csis.bits-hyderabad.ac.in/raise26robothon/" target="_blank" rel="noopener">Open the portal</a><a class="btn" href="https://csis.bits-hyderabad.ac.in/raise26robothon/leaderboard" target="_blank" rel="noopener">Leaderboard</a></div>
       </article>
     </div>
   </div>
@@ -553,7 +553,7 @@ python -m raise26_challenge.validate my_submission/</pre>
     </div>
     <div class="timeline">
       <div class="key"><b>19 Dec 2026</b><span>Workshop at BITS Hyderabad; kit v1.0 released</span></div>
-      <div><b>Late Dec</b><span>Hidden-scene scorer and leaderboard go live</span></div>
+      <div><b>Late Dec</b><span>Hidden-scene scorer and leaderboard live (<a href="https://csis.bits-hyderabad.ac.in/raise26robothon/leaderboard" target="_blank" rel="noopener">portal</a>)</span></div>
       <div><b>Early Jan 2027</b><span>Real-time runner announced (about 20 ms per step, actuator delay, sensor noise)</span></div>
       <div class="key"><b>26 Jan 2027</b><span>Republic Day: submission deadline</span></div>
       <div><b>After 26 Jan</b><span>Evaluation on the hidden scenes, results and live showcase (date to be announced)</span></div>
